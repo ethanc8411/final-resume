@@ -1,0 +1,112 @@
+/* Edit colors, spacing, fonts, and layout here. */
+:root {
+  --accent: #173B70;
+  --text: #222;
+  --muted: #555;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 36px 18px;
+  background: #f2f3f5;
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.42;
+}
+
+.resume {
+  width: min(8.5in, 100%);
+  min-height: 11in;
+  margin: 0 auto;
+  padding: 0.62in 0.72in;
+  background: #fff;
+  box-shadow: 0 3px 18px rgba(0,0,0,.09);
+}
+
+.top {
+  text-align: center;
+  margin-bottom: 26px;
+}
+
+h1 {
+  color: var(--accent);
+  font-size: 30px;
+  letter-spacing: 1.2px;
+  margin: 0 0 7px;
+  text-transform: uppercase;
+}
+
+.contact {
+  color: var(--muted);
+  font-size: 10.5pt;
+  margin: 0;
+}
+
+.contact span { color: var(--accent); padding: 0 5px; }
+
+section { margin-top: 21px; }
+
+h2 {
+  color: var(--accent);
+  font-size: 15px;
+  letter-spacing: 1.1px;
+  text-transform: uppercase;
+  margin: 0 0 10px;
+  padding-bottom: 5px;
+  border-bottom: 2px solid var(--accent);
+}
+
+p { margin: 4px 0; font-size: 10.5pt; }
+
+.entry { margin: 0 0 14px; }
+
+.entry-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 14px;
+}
+
+h3 {
+  font-size: 11.5pt;
+  margin: 0;
+  color: #171717;
+}
+
+.date {
+  white-space: nowrap;
+  color: var(--muted);
+  font-size: 9.5pt;
+}
+
+.subheading {
+  color: #333;
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+ul {
+  margin: 5px 0 0 18px;
+  padding: 0;
+}
+
+li {
+  font-size: 10.25pt;
+  margin: 2px 0;
+  padding-left: 2px;
+}
+
+strong { color: #222; }
+
+@media print {
+  @page { size: Letter; margin: 0; }
+  body { background: #fff; padding: 0; }
+  .resume {
+    width: 8.5in;
+    min-height: 11in;
+    box-shadow: none;
+    margin: 0;
+  }
+}
